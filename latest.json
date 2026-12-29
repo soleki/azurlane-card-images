@@ -6,6 +6,10 @@
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROXNXblZObXNDeVZTaitlOUxCdzFXRlcyRnFyeWF5TklMYlpEQS83THdSeEpmWXZKSWl6MFh2enU4VmFZc0JJN1MyM01XT2czZElSNVAzSFJzbzEvdFg3VGhEY2hkSlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY3OTg4CWZpbGU6QXp1ciBMYW5lIERvY2tfMC4xLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS40Cm1Fd0d5MFFnOTh4VXYwNElqcVd6eUdxTGVTWkcwaFYyT0tsaUxkSkZDUGpRdDViREl4VXJjQXBuRUh4UHFpNHlYOEtpSWN5bUxsK29UZ3U0bXhxVENnPT0K",
       "url": "https://github.com/soleki/azurlane-tauri/releases/download/v0.1.4/Azur.Lane.Dock_0.1.4_x64-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROXNXblZObXNDeVZTaitlOUxCdzFXRlcyRnFyeWF5TklMYlpEQS83THdSeEpmWXZKSWl6MFh2enU4VmFZc0JJN1MyM01XT2czZElSNVAzSFJzbzEvdFg3VGhEY2hkSlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY3OTg4CWZpbGU6QXp1ciBMYW5lIERvY2tfMC4xLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS40Cm1Fd0d5MFFnOTh4VXYwNElqcVd6eUdxTGVTWkcwaFYyT0tsaUxkSkZDUGpRdDViREl4VXJjQXBuRUh4UHFpNHlYOEtpSWN5bUxsK29UZ3U0bXhxVENnPT0K",
+      "url": "https://github.com/soleki/azurlane-tauri/releases/download/v0.1.4/Azur.Lane.Dock_0.1.4_x64-setup.exe"
     }
   }
 }

@@ -1,15 +1,15 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "notes": "See the assets below to download and install. The app will offer this update automatically on next launch.",
-  "pub_date": "2026-12-29T18:35:27.803Z",
+  "pub_date": "2027-01-01T21:46:28.435Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaklUVWNnNWJ1bXR5cEl1akFCeGs4YUltdWlPY1pvSHcydEhtWHlTSTN0WmdCZjE1MFZCbHJWRitSbFAxZzhmRHpzdTlvSzJKS0Rsb3dIeXJzdWdhak94TitrMW56dUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY5MzE5CWZpbGU6QXp1ciBMYW5lIERvY2tfMC4xLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS41CkpodnJEY0s3czQ1Wmhwb1YyeXI4aWNBQThGbFNOaUZBSWR3bkdINXczWVlILzl5ZmxDanhnSk9sOXJZMDNQQi91OC9JOEo1dDZiUHBJcU1Xcy9HdEN3PT0K",
-      "url": "https://github.com/soleki/azurlane-tauri/releases/download/v0.1.5/Azur.Lane.Dock_0.1.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaklUVWNnNWJ1bWhiQW5POUIvZ3NGSFQ3M0pjSnBLY2NHM3J0LzdXQnlyV3QxL2lPWnUvQXRaQXFIVVhmTC8yZFpOREJHQTZKZ2lKTG5EdFJSRWdlSzNuRUptN0Vob1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODM5OTg1CWZpbGU6QXp1ciBMYW5lIERvY2tfMC4xLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42CjJaS21iRVk0UDBFVnFIQVkwWHJreW1mYmZxMmNPZjY1NzNGS0RZK0RUNmVDUVRxWXMzZ1I1Q0tOVjc4MnBQeXgrOENiWHZheGZLSnlMK3NScmVaSkFnPT0K",
+      "url": "https://github.com/soleki/azurlane-tauri/releases/download/v0.1.6/Azur.Lane.Dock_0.1.6_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaklUVWNnNWJ1bXR5cEl1akFCeGs4YUltdWlPY1pvSHcydEhtWHlTSTN0WmdCZjE1MFZCbHJWRitSbFAxZzhmRHpzdTlvSzJKS0Rsb3dIeXJzdWdhak94TitrMW56dUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY5MzE5CWZpbGU6QXp1ciBMYW5lIERvY2tfMC4xLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS41CkpodnJEY0s3czQ1Wmhwb1YyeXI4aWNBQThGbFNOaUZBSWR3bkdINXczWVlILzl5ZmxDanhnSk9sOXJZMDNQQi91OC9JOEo1dDZiUHBJcU1Xcy9HdEN3PT0K",
-      "url": "https://github.com/soleki/azurlane-tauri/releases/download/v0.1.5/Azur.Lane.Dock_0.1.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaklUVWNnNWJ1bWhiQW5POUIvZ3NGSFQ3M0pjSnBLY2NHM3J0LzdXQnlyV3QxL2lPWnUvQXRaQXFIVVhmTC8yZFpOREJHQTZKZ2lKTG5EdFJSRWdlSzNuRUptN0Vob1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODM5OTg1CWZpbGU6QXp1ciBMYW5lIERvY2tfMC4xLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42CjJaS21iRVk0UDBFVnFIQVkwWHJreW1mYmZxMmNPZjY1NzNGS0RZK0RUNmVDUVRxWXMzZ1I1Q0tOVjc4MnBQeXgrOENiWHZheGZLSnlMK3NScmVaSkFnPT0K",
+      "url": "https://github.com/soleki/azurlane-tauri/releases/download/v0.1.6/Azur.Lane.Dock_0.1.6_x64-setup.exe"
     }
   }
 }
